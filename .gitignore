@@ -1,0 +1,11 @@
+node_modules/
+data/
+*.db
+.DS_Store
+*.log
+.env*
+coverage/
+dist/
+build/
+*.tmp
+*.swp

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collect &amp; Reward</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Collect &amp; Reward</h1>
+    <nav class="tabs">
+      <button class="tab active" data-tab="setup">Setup</button>
+      <button class="tab" data-tab="staff">Staff</button>
+      <button class="tab" data-tab="customer">Customer</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Setup Tab -->
+    <section id="tab-setup" class="tab-content active">
+      <h2>Event Setup</h2>
+
+      <div class="card">
+        <h3>1. Register Company</h3>
+        <form id="form-company">
+          <label for="company-name">Company Name</label>
+          <input type="text" id="company-name" required placeholder="e.g. FunCo">
+          <button type="submit">Register</button>
+        </form>
+        <div id="company-result" class="result"></div>
+      </div>
+
+      <div class="card">
+        <h3>2. Create Event</h3>
+        <form id="form-event">
+          <label for="event-company-id">Company ID</label>
+          <input type="number" id="event-company-id" required min="1" placeholder="1">
+          <label for="event-title">Event Title</label>
+          <input type="text" id="event-title" required placeholder="e.g. Summer Fest">
+          <button type="submit">Create Event</button>
+        </form>
+        <div id="event-result" class="result"></div>
+      </div>
+
+      <div class="card">
+        <h3>3. Add Booth</h3>
+        <form id="form-booth">
+          <label for="booth-event-id">Event ID</label>
+          <input type="number" id="booth-event-id" required min="1" placeholder="1">
+          <label for="booth-name">Booth Name</label>
+          <input type="text" id="booth-name" required placeholder="e.g. Ring Toss">
+          <button type="submit">Add Booth</button>
+        </form>
+        <div id="booth-result" class="result"></div>
+      </div>
+    </section>
+
+    <!-- Staff Tab -->
+    <section id="tab-staff" class="tab-content">
+      <h2>Staff Panel</h2>
+
+      <div class="card">
+        <h3>Award Stamp</h3>
+        <form id="form-stamp">
+          <label for="stamp-event-id">Event ID</label>
+          <input type="number" id="stamp-event-id" required min="1" placeholder="1">
+          <label for="stamp-customer-code">Customer Code</label>
+          <input type="text" id="stamp-customer-code" required placeholder="e.g. A7X3K2" maxlength="6">
+          <label for="stamp-booth-id">Booth ID</label>
+          <input type="number" id="stamp-booth-id" required min="1" placeholder="1">
+          <button type="submit">Award Stamp</button>
+        </form>
+        <div id="stamp-result" class="result"></div>
+      </div>
+    </section>
+
+    <!-- Customer Tab -->
+    <section id="tab-customer" class="tab-content">
+      <h2>Customer View</h2>
+
+      <div class="card">
+        <h3>Join Event</h3>
+        <form id="form-join">
+          <label for="join-event-id">Event ID</label>
+          <input type="number" id="join-event-id" required min="1" placeholder="1">
+          <button type="submit">Join Event</button>
+        </form>
+        <div id="join-result" class="result"></div>
+      </div>
+
+      <div class="card">
+        <h3>Check Status</h3>
+        <form id="form-status">
+          <label for="status-event-id">Event ID</label>
+          <input type="number" id="status-event-id" required min="1" placeholder="1">
+          <label for="status-code">Customer Code</label>
+          <input type="text" id="status-code" required placeholder="e.g. A7X3K2" maxlength="6">
+          <button type="submit">Check Status</button>
+        </form>
+        <div id="status-result" class="result"></div>
+      </div>
+
+      <div class="card" id="redeem-section" style="display:none;">
+        <h3>Redeem Reward</h3>
+        <button id="btn-redeem">Redeem Now!</button>
+        <div id="redeem-result" class="result"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "collect-and-reward",
+  "version": "1.0.0",
+  "description": "Stamp collection and reward redemption platform — MVP POC",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "lint": "eslint src/ tests/",
+    "format:check": "prettier --check 'src/**/*.js' 'tests/**/*.js' 'public/**/*.{js,css,html}'"
+  },
+  "keywords": [
+    "stamps",
+    "rewards",
+    "events"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.3",
+    "prettier": "^3.8.1",
+    "supertest": "^7.2.2"
+  }
+}
